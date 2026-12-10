@@ -1,8 +1,8 @@
-Vytvoríme základnú HTML štruktúru.
+-Vytvoríme základnú HTML štruktúru.
 
-Navrhneme navigáciu a úvodnú obrazovku.
+-Navrhneme navigáciu a úvodnú obrazovku.
 
-Vytvoríme sekciu About Me a Skills.
+-Vytvoríme sekciu About Me a Skills.
 
 Pridáme tvoje projekty Smart AI To-Do Planner a Shared Photo Album.
 
@@ -12,4 +12,4 @@ Vytvoríme slovenskú a anglickú verziu.
 
 Prispôsobíme stránku mobilom.
 
-Zverejníme ju na internete.
+-Zverejníme ju na internete.
